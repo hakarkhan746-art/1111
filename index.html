@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>1111</title>
+    <style>
+        body { background: #000; color: #00ffff; font-family: 'Courier New', monospace; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; overflow: hidden; }
+        
+        /* मुख्य डिस्प्ले एरिया */
+        #display-area { width: 90%; max-width: 600px; height: 60%; border: 2px solid #00ffff; background: rgba(0,255,255,0.05); display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; box-shadow: 0 0 20px #00ffff; padding: 20px; }
+
+        /* चमकता हुआ 1111 */
+        .glitch-text { font-size: 3rem; font-weight: bold; text-shadow: 0 0 10px #00ffff; animation: blink 1.5s infinite; }
+        @keyframes blink { 50% { opacity: 0.3; } }
+
+        /* इनपुट बॉक्स */
+        input { margin-top: 30px; width: 80%; background: transparent; border: none; border-bottom: 2px solid #00ffff; color: #fff; padding: 10px; text-align: center; font-size: 1.2rem; outline: none; }
+
+        /* गुप्त पेज */
+        .hidden-page { display: none; text-align: center; }
+        .identity-tag { color: #fff; text-shadow: 0 0 10px #00ffff; font-weight: bold; }
+        
+        #log-screen { text-align: left; font-size: 12px; color: #0f0; width: 100%; height: 100%; overflow-y: auto; }
+    </style>
+</head>
+<body onclick="startVoice()">
+
+    <div id="display-area">
+        <div id="home-page" class="hidden-page" style="display: block;">
+            <div class="glitch-text">1111</div>
+            <p style="color: #333;">SECURITY PORTAL ACTIVE</p>
+        </div>
+
+        <div id="master-page" class="hidden-page">
+            <div class="identity-tag">
+                👑 सुफ़ियान खान (बालेगांव) 👑<br>
